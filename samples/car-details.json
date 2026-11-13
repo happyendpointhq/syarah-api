@@ -1,0 +1,531 @@
+{
+  "success": true,
+  "data": {
+    "car_id": "307081",
+    "details": {
+      "id": 307081,
+      "type": 2,
+      "title": "Used 2023 Great Wall Tank 300 Conqueror  Red Color for sale - 307081 | Syarah",
+      "is_sold": false,
+      "is_deleted": false,
+      "is_preowned": 0,
+      "is_chinese": true,
+      "is_test": false,
+      "favorite_id": null,
+      "mojaz_link": null,
+      "share_link": "https://syarah.com/en/cardetail/great-wall-tank-300-used-307081",
+      "installment_fees": 10,
+      "tags": [
+        {
+          "tag_name": "Used",
+          "icon": null,
+          "text_color": "#4B5A6B",
+          "background_color": "#F1F6FC"
+        },
+        {
+          "tag_name": "Save",
+          "attr": "30,800",
+          "icon": "https://cdn.syarah.com/syarah/bundles/burn.svg",
+          "text_color": "#ffffff",
+          "background_color": "#00b362"
+        },
+        {
+          "tag_name": "Covered by the Manufacturer's Warranty",
+          "icon": "https://cdn.syarah.com/syarah/bundles/warranty-used-tag.png",
+          "text_color": "#EC6234",
+          "background_color": "#FDEFEB",
+          "tag_key": "eligible"
+        }
+      ],
+      "owned_by_us": 1,
+      "price_saving": {
+        "box": {
+          "tag_name": "Save <b>0</b> SAR from the car price",
+          "icon": "https://cdn.syarah.com/syarah/bundles/discount_green.svg",
+          "text_color": "#00B658",
+          "background_color": "#E8FAF2"
+        }
+      },
+      "have_finance": true,
+      "delivery_hour24": false,
+      "low_mileage_text": {
+        "pre_text": "Less than",
+        "post_text": "",
+        "value_text": "50,000",
+        "unit": "KM"
+      },
+      "details_card": {
+        "make": {
+          "id": 18,
+          "name": "Great Wall",
+          "label": "Brand",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_make.svg",
+          "altName": "جريت وول"
+        },
+        "model": {
+          "id": 2234,
+          "name": "Tank 300",
+          "label": "Model",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_model.svg",
+          "altName": "تانك 300"
+        },
+        "years": {
+          "id": 2023,
+          "name": "2023",
+          "label": "Model",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_year.svg"
+        },
+        "extension": {
+          "id": 2461,
+          "name": "Conqueror",
+          "label": "Extension",
+          "icon": "https://cdn.syarah.com/syarah/bundles/Extention.svg",
+          "altName": "كونكيرور"
+        },
+        "exterior_color": {
+          "id": 4,
+          "name": "Red",
+          "label": "Exterior color",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/ext_color.svg",
+          "code": "#DA3434"
+        },
+        "interior_color": {
+          "id": 2,
+          "name": "Black",
+          "label": "Interior color",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/int_color.svg",
+          "code": "#000000"
+        },
+        "car_origin": {
+          "id": 1,
+          "name": "Saudi",
+          "label": "Origin",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_origin.svg"
+        },
+        "fuel_types": {
+          "id": 1,
+          "name": "Gasoline",
+          "label": "Fuel",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/fuel_type.svg"
+        },
+        "transmission_type": {
+          "id": 2,
+          "name": "Automatic",
+          "label": "Gear",
+          "icon": "https://cdn.syarah.com/syarah/bundles/Gear.svg"
+        },
+        "gear_speed": {
+          "id": 8,
+          "name": 8,
+          "label": "Gear speeds",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/gear_speed.svg"
+        },
+        "cylinders": {
+          "id": 4,
+          "name": "4 Cylinder",
+          "label": "Cylinders",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/cylinder.svg"
+        },
+        "is_new": {
+          "id": 0,
+          "name": "used",
+          "label": "Condition",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_status.svg",
+          "altName": "مستعملة"
+        },
+        "engine_size": {
+          "id": 11,
+          "name": "2.0",
+          "label": "Engine Size",
+          "icon": "https://cdn.syarah.com/syarah/bundles/engine_size.svg"
+        },
+        "milage": {
+          "id": 47262,
+          "name": "47262 KM",
+          "label": "Mileage ",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_meter.svg"
+        },
+        "drivetrain_type": {
+          "id": 1,
+          "name": "Double (4x4)",
+          "label": "Drivetrain",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_drivetrain.svg"
+        },
+        "cabins_numbers": {
+          "id": 2,
+          "name": "Two Cabin",
+          "label": "Cabin",
+          "icon": "https://cdn.syarah.com/syarah/bundles/Car Door1.svg"
+        },
+        "number_of_keys": {
+          "id": 2,
+          "name": 2,
+          "label": "Number of Keys ",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_key.svg"
+        },
+        "seats": {
+          "id": 5,
+          "name": 5,
+          "label": "Number of seats",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_seats.svg"
+        },
+        "engine_type": {
+          "id": 2,
+          "name": "Turbo",
+          "label": "Engine type",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_engine_type.svg"
+        },
+        "fuel_tank": {
+          "id": 51,
+          "name": "51 Liter",
+          "label": "Fuel tank capacity",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/fuel_tank.svg"
+        },
+        "horse_power": {
+          "id": 217,
+          "name": "217 horse",
+          "label": "Horsepower capacity",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_horse_power.svg"
+        },
+        "doors": {
+          "id": 4,
+          "name": 4,
+          "label": "Number of doors",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/doors.svg"
+        }
+      },
+      "warranty_card": {
+        "warranty": {
+          "id": null,
+          "name": "Syarah Warranty ",
+          "label": "Warranty",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_shield.svg"
+        },
+        "wakeel": {
+          "id": 104,
+          "name": "Automotive Distribution & Marketing Co. Ltd.",
+          "label": "Dealer",
+          "icon": "https://cdn.syarah.com/syarah/bundles/post_details/car_agent.svg"
+        }
+      },
+      "warranty_price_details": {
+        "price": 0,
+        "vat": 0,
+        "priceWithVat": 0
+      },
+      "limited_quantity": false,
+      "h1": "2023 Great Wall Tank 300 Conqueror ",
+      "product_url": "/en/cardetail/great-wall-tank-300-used-307081",
+      "product_url_alt": "/cardetail/great-wall-tank-300-used-307081",
+      "color_variants": [
+        {
+          "color_id": 1,
+          "color_code": "#FFFFFF",
+          "post_id": 141220,
+          "name_ar": "White",
+          "name_en": "White"
+        },
+        {
+          "color_id": 2,
+          "color_code": "#000000",
+          "post_id": 143919,
+          "name_ar": "Black",
+          "name_en": "Black"
+        }
+      ],
+      "finance_calculator_data": {
+        "first_payment": 0,
+        "last_payment": 0.2,
+        "installment_period": 60,
+        "profit_rate": 0.077,
+        "insurance": 0,
+        "profit_margin": "1000",
+        "registration_fees": 0,
+        "price_type": "base_price",
+        "our_profit_rate": 0.07,
+        "tax_rate": 0.15,
+        "type": "used",
+        "warranty": 0,
+        "road_service": 79,
+        "preowned": false
+      },
+      "has_tamara": false,
+      "bnpl_options": [
+        {
+          "type": "amwal",
+          "image_url": "https://cdn.syarah.com/syarah/bundles/bnpl-amwal-logo-v6.png",
+          "description": "Pay in up to 24 installments, Shariah-compliant",
+          "order": 1
+        }
+      ],
+      "is_eligible_for_arib": true,
+      "campaigns": {
+        "cash": {
+          "id": 89,
+          "type": "cash",
+          "title": "Last Chance offer ",
+          "text": "Limited Quantity",
+          "text_en": "Limited Quantity",
+          "mobile_image": "https://cdn-frontend-r2.syarah.com/prod/marketing_theme_campaign/1785924560-821.webp?v=mrqi",
+          "desktop_image": "https://cdn-frontend-r2.syarah.com/prod/marketing_theme_campaign/1785924561-660.webp?v=0lcs",
+          "description": "<body dir=\"ltr\">\n  <meta\n    name=\"viewport\"\n    content=\"height=device-height,width=device-width, initial-scale=1, maximum-scale=1, user-scalable = yes\" />\n  \n  <link\n    href=\"https://fonts.googleapis.com/css?family=Lato:400,600,700,900\"\n    rel=\"stylesheet\" />\n  <style>\n    *,\n    *::before,\n    *::after {\n      box-sizing: border-box;\n    }\n    html,\n    body,\n    div,\n    span,\n    h1,\n    h2,\n    h3,\n    h4,\n    h5,\n    h6,\n    p,\n    pre,\n    a,\n    ol,\n    ul,\n    li {\n      margin: 0;\n      padding: 0;\n      border: 0;\n      font-size: 100%;\n      font: inherit;\n      vertical-align: baseline;\n    }\n\n    body {\n      line-height: 1;\n    }\n    ol,\n    ul {\n      list-style: none;\n    }\n    * {\n      font-family: \"Lato\", sans-serif !important;\n      direction: ltr;\n    }\n  </style>\n  <p class=\"isSelectedEnd\">Get the car you’ve been wanting 🚗🔥 Limited availability! Don’t wait—book yours now before it’s gone.</p><p><em><a href=\"https://syarah.com/en/terms-landing\" target=\"_blank\">Terms &amp; Conditions apply.</a></em></p>\n</body>",
+          "counter_timestamp": null,
+          "bg_color": "#f22c2c",
+          "duration": 8000
+        },
+        "finance": null,
+        "campaigns": [
+          {
+            "id": 89,
+            "type": "cash",
+            "title": "Last Chance offer ",
+            "text": "Limited Quantity",
+            "text_en": "Limited Quantity",
+            "mobile_image": "https://cdn-frontend-r2.syarah.com/prod/marketing_theme_campaign/1785924560-821.webp?v=mrqi",
+            "desktop_image": "https://cdn-frontend-r2.syarah.com/prod/marketing_theme_campaign/1785924561-660.webp?v=0lcs",
+            "description": "<body dir=\"ltr\">\n  <meta\n    name=\"viewport\"\n    content=\"height=device-height,width=device-width, initial-scale=1, maximum-scale=1, user-scalable = yes\" />\n  \n  <link\n    href=\"https://fonts.googleapis.com/css?family=Lato:400,600,700,900\"\n    rel=\"stylesheet\" />\n  <style>\n    *,\n    *::before,\n    *::after {\n      box-sizing: border-box;\n    }\n    html,\n    body,\n    div,\n    span,\n    h1,\n    h2,\n    h3,\n    h4,\n    h5,\n    h6,\n    p,\n    pre,\n    a,\n    ol,\n    ul,\n    li {\n      margin: 0;\n      padding: 0;\n      border: 0;\n      font-size: 100%;\n      font: inherit;\n      vertical-align: baseline;\n    }\n\n    body {\n      line-height: 1;\n    }\n    ol,\n    ul {\n      list-style: none;\n    }\n    * {\n      font-family: \"Lato\", sans-serif !important;\n      direction: ltr;\n    }\n  </style>\n  <p class=\"isSelectedEnd\">Get the car you’ve been wanting 🚗🔥 Limited availability! Don’t wait—book yours now before it’s gone.</p><p><em><a href=\"https://syarah.com/en/terms-landing\" target=\"_blank\">Terms &amp; Conditions apply.</a></em></p>\n</body>",
+            "counter_timestamp": null,
+            "bg_color": "#f22c2c",
+            "duration": 8000
+          }
+        ],
+        "id": [
+          89
+        ],
+        "counter_timestamp": null,
+        "popup_title": "Last Chance offer ",
+        "text": "Limited Quantity",
+        "bg_color": "#f22c2c"
+      },
+      "campaign_tags": []
+    },
+    "price": {
+      "currency": "SAR",
+      "vat_price": {
+        "text": "102,700",
+        "header": "After VAT"
+      },
+      "none_vat_price": {
+        "text": "57,900",
+        "header": "Before VAT"
+      },
+      "old_price": {
+        "text": "133,500",
+        "text_with_vat": "133,500"
+      },
+      "finance_price": {
+        "text": "2,194",
+        "header": "Estimated monthly payment. Comprehensive Insurance not included",
+        "first_payment": "0",
+        "last_payment": "22,208",
+        "installment_period": "60"
+      }
+    },
+    "options": {
+      "most_popular": null,
+      "options": [
+        {
+          "id": 3,
+          "category": "Safety",
+          "data": [
+            {
+              "id": 14,
+              "category_id": 3,
+              "name": "ABS"
+            }
+          ]
+        }
+      ]
+    },
+    "story": {
+      "cash_story": {
+        "title": "How to buy your car from Syarah?",
+        "img": "https://cdn.syarah.com/global/syarah_stories/3/1655714587-590.png",
+        "data": [
+          {
+            "image": "https://cdn.syarah.com/global/syarah_stories/3/1655714587-590.png",
+            "darkColor": "#4aa7dd",
+            "lightColor": "#304ba5"
+          }
+        ]
+      },
+      "finance_story": {
+        "title": "How to finance your car from Syarah? ",
+        "img": "https://cdn.syarah.com/global/syarah_stories/4/1655714595-246.png",
+        "data": [
+          {
+            "image": "https://cdn.syarah.com/global/syarah_stories/4/1655714595-246.png",
+            "darkColor": "#4aa7dd",
+            "lightColor": "#304ba5"
+          }
+        ]
+      }
+    },
+    "mostPopularOptions": [],
+    "quality": {
+      "usps": [
+        {
+          "title": "10 Days Trial Money-back Guarantee",
+          "contant": "Buy a guaranteed used car now and get a refund guarantee for any reason within 10 days, return the car and get your full money back, “Syarah” provides you with a full refund guarantee within 10 days from the date of receiving your car for any reason. There are no fees to return the car, and the price you paid for the car will be refunded, and the aim of this service is to grant you peace of mind when you buy a used car.",
+          "icon": "https://cdn.syarah.com/syarah/bundles/dm4.svg"
+        },
+        {
+          "title": "Full Inspection of 200+ Points",
+          "new_title": "Over 200 inspection points",
+          "contant": "We inspect each car for more than 200 points to ensure that it performs to your full satisfaction. Only the best cars are selected and published.",
+          "contant_new": "inspection points description 200",
+          "icon": "https://cdn.syarah.com/syarah/bundles/dm3.svg"
+        }
+      ],
+      "popup": {
+        "main_img": "https://cdn.syarah.com/syarah/bundles/GuaranteedENNew.svg",
+        "items": [
+          {
+            "title": "10 Days Trial Money-back Guarantee",
+            "contant": "You can return the car for any reason within 10 days and get full refund",
+            "icon": "https://cdn.syarah.com/syarah/bundles/dm4.svg"
+          },
+          {
+            "title": "200+ Points Inspection",
+            "new_title": "Inspect more than 200 points",
+            "contant": "We inspect our used cars in more than 200 points and ensure their cleanliness and performance.",
+            "contant_new": "We inspect our used cars at more than 200 points and ensure their cleanliness and performance.\n",
+            "icon": "https://cdn.syarah.com/syarah/bundles/dm3.svg"
+          }
+        ]
+      }
+    },
+    "analytics": {
+      "id": 307081,
+      "name": "Great Wall Tank 300 Conqueror 2023 Full",
+      "price": 102700,
+      "brand": "Great Wall",
+      "category": "Syarah",
+      "variant": "Tank 300 2023",
+      "model": "Tank 300",
+      "year": 2023,
+      "origin": "Saudi",
+      "options": "Full",
+      "condition": "Used",
+      "isNew": 0,
+      "color": "red",
+      "interior_color": "black",
+      "fuel": "Gasoline",
+      "transmission": "Automatic",
+      "cabin": "",
+      "cylinder": 4,
+      "mileage": 47262,
+      "drivetrain": "Double (4x4)",
+      "engine_size": "2.0",
+      "shape": "SUV",
+      "dimension1": "Great Wall",
+      "dimension2": "Tank 300",
+      "dimension3": 2023,
+      "dimension4": "Used",
+      "dimension5": "Syarah",
+      "dimension6": "Saudi|Full",
+      "dimension7": "Gasoline|Automatic|Double (4x4)",
+      "dimension8": "4|2.0",
+      "dimension9": "SUV|red",
+      "dimension10": 47262,
+      "post_features": "Front & Rear Power Windows/USB Input/ABS/Rim Wheels/Leather Seats/ Rear AC Vents/Fingerprint Ignition/Steering Wheel Controls/Cruise Control/A/C Auto/Remote Entry/Drive Mode/Power seats/Voice control/ Foldable rear seats/Paddle shift/Bluetooth/Power connection/Camera 360/Media screen/Radio/Dual Airbag (Driver & Passenger)/Center Lock/Electronic Stability Program/Brake Assist System/Safety belts/Electronic Brakeforce Distribution/Hill Descent Control/Traction Control System/Auto Hold/Electrical Mirrors/Front Fog Lamps/Rear Parking Sensors/Sunroof/Side Turn Signals/Keyless Entry System/Rear Fog Lights/Side sills/Hanaya/Headlight Electronic Adjustment/Electrical Fold Outside Mirror/Rear Central Arm Rest/Rear Camera/Side camera/Crawl Control/Window Defroster"
+    },
+    "gallery": {
+      "campaign": {
+        "id": 89,
+        "type": "campaign",
+        "img_url": "https://cdn-frontend-r2.syarah.com/prod/marketing_theme_campaign/1785924561-660.webp?v=cawx",
+        "img_thumb_url": "https://cdn-frontend-r2.syarah.com/prod/marketing_theme_campaign/1785924560-821.webp?v=l4oj",
+        "bg_color": "#f22c2c"
+      },
+      "has_video": false,
+      "images": [
+        {
+          "id": 6198220,
+          "type": "image",
+          "img_url": "https://cdn.syarah.com/photos-thumbs/online-v1/0x683/online/posts/307081/orignal-1784461770-586_cut.jpg?v=3",
+          "is_featured": 1,
+          "img_type": "exterior"
+        },
+        {
+          "id": 6137649,
+          "type": "image",
+          "img_url": "https://cdn.syarah.com/photos-thumbs/online-v1/0x683/online/posts/307081/orignal-307081-23-1784373019.jpg?v=3",
+          "is_featured": 0,
+          "img_type": "interior"
+        }
+      ],
+      "has_spin": false,
+      "spin_code": false
+    },
+    "video": [],
+    "g4Data": {
+      "post_id": "307081",
+      "post_city": "Riyadh",
+      "post_make": "Great Wall",
+      "post_model": "Tank 300",
+      "post_ext": "Conqueror",
+      "post_year": "2023",
+      "post_origin": "Saudi",
+      "post_condition": "used",
+      "post_fuel": "Gasoline",
+      "post_transmission": "Automatic",
+      "post_price": 102700,
+      "post_cabin": null,
+      "post_cylinder": "4",
+      "post_mileage": "47262",
+      "post_drivetrain": "Double (4x4)",
+      "post_engine_size": "2.0",
+      "post_exterior_color": "Red",
+      "post_interior_color": "Black",
+      "inventory_type": "1",
+      "inventory_type_string": "Owned",
+      "is_finance": "yes",
+      "marketing_theme": null,
+      "theme_type": null,
+      "referral_location": "post view",
+      "has_timer": false,
+      "post_discount": 30800,
+      "list_date": "2026-07-18",
+      "lot_age": 84
+    },
+    "fuel": {
+      "fuel_economy": 12.1,
+      "level_name": "Excellent",
+      "level_class": "Excellent",
+      "color": "#64bb48",
+      "level_id": 1,
+      "list_of_level": [
+        {
+          "ar": "ممتاز",
+          "en": "Excellent",
+          "color": "#64bb48",
+          "id": 1
+        },
+        {
+          "ar": "جيد جداً",
+          "en": "Very Good",
+          "color": "#86c979",
+          "id": 2
+        },
+        {
+          "ar": "جيد",
+          "en": "Good",
+          "color": "#bad78a",
+          "id": 3
+        }
+      ],
+      "fuel_type": "Gasoline"
+    },
+    "footer": {
+      "reserved": 0,
+      "arboun": "500",
+      "arboun_notice": "The down payment is fully refundable registration stage, and it will be deducted from the total amount.",
+      "reserved_msg": "إحجزها الآن",
+      "sales_btn": "Call Us To Book",
+      "reserve_btn_text": "Book it now 500 SAR",
+      "isHasArboun": false,
+      "is_working_time": 1
+    }
+  }
+}

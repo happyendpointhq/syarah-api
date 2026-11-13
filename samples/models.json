@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "data": {
+    "make_id": "4",
+    "models": [
+      {
+        "id": "7",
+        "name_ar": "لاندكروزر",
+        "name_en": "Land Cruiser",
+        "parent_id": "4"
+      },
+      {
+        "id": "9",
+        "name_ar": "كورولا",
+        "name_en": "Corolla",
+        "parent_id": "4"
+      },
+      {
+        "id": "20",
+        "name_ar": "اوريس",
+        "name_en": "Auris",
+        "parent_id": "4"
+      }
+    ]
+  }
+}

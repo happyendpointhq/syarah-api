@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "data": {
+    "makes": [
+      {
+        "id": "4",
+        "name_ar": "تويوتا",
+        "name_en": "toyota",
+        "origin_name_en": "Toyota",
+        "logo": "https://cdn-frontend-r2.syarah.com/prod/cars/4.png"
+      },
+      {
+        "id": "60",
+        "name_ar": "هيونداي",
+        "name_en": "hyundai",
+        "origin_name_en": "Hyundai",
+        "logo": "https://cdn-frontend-r2.syarah.com/prod/cars/60.png"
+      },
+      {
+        "id": "38",
+        "name_ar": "كيا",
+        "name_en": "kia",
+        "origin_name_en": "Kia",
+        "logo": "https://cdn-frontend-r2.syarah.com/prod/cars/38.png"
+      }
+    ]
+  }
+}

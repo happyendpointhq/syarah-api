@@ -1,0 +1,288 @@
+{
+  "success": true,
+  "data": {
+    "products": [
+      {
+        "campaign_bg_color_hex": "#f22c2c",
+        "campaign_id": "89",
+        "condition_id": "0",
+        "discount": "14,200",
+        "drop_price": "66,000",
+        "has_tamara": false,
+        "id": "304548",
+        "image_url": "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/304548/orignal-1781077668-133_cut.jpg?v=1",
+        "images_urls": [
+          "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/304548/orignal-1781077668-133_cut.jpg?v=1",
+          "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/304548/orignal-1781077676-149_cut.jpg?v=1"
+        ],
+        "is_booked": false,
+        "monthly_installment": "1,118",
+        "product_url": "/en/cardetail/hyundai-kona-used-304548",
+        "sellingprice": "51,800",
+        "uniqueId": 304548,
+        "title": "Hyundai Kona Fleet 2024 ",
+        "tags": [
+          {
+            "key": "used",
+            "text": "Used"
+          },
+          {
+            "key": "odometer",
+            "text": "97,961 KM"
+          }
+        ],
+        "campaign_txt": "Limited Quantity",
+        "campaigns": [
+          {
+            "id": 89,
+            "type": 1,
+            "text": "Limited Quantity",
+            "bg_color": "#f22c2c",
+            "description": "<p class=\"isSelectedEnd\">Get the car you’ve been wanting 🚗🔥 Limited availability! Don’t wait—book yours now before it’s gone.</p><p><em><a href=\"https://syarah.com/en/terms-landing\" target=\"_blank\">Terms &amp; Conditions apply.</a></em></p>",
+            "duration": 8000
+          }
+        ],
+        "campaign_tags": [],
+        "warranty_tag": {
+          "tag_name": "**Inspected & Guaranteed**",
+          "icon": "https://cdn.syarah.com/syarah/bundles/warranty-verified.png",
+          "text_color": "#3C56D4",
+          "background_color": "#EFF6FF",
+          "tag_key": "inspected"
+        },
+        "g4_data_layer": {
+          "post_id": "304548",
+          "post_price": 51800,
+          "post_make": "Hyundai",
+          "post_model": "Kona",
+          "post_year": 2024,
+          "post_ext": "Fleet",
+          "post_origin": "GCC",
+          "post_condition": "Used",
+          "post_city": "Riyadh",
+          "post_exterior_color_id": "leaden",
+          "post_interior_color_id": "Beige",
+          "post_fuel": "Gasoline",
+          "post_transmission": "Automatic",
+          "post_cabin": null,
+          "post_mileage": "97,961",
+          "post_drivetrain": "FWD",
+          "post_engine_size": "2.0",
+          "post_cylinder": null,
+          "is_finance": "yes",
+          "inventory_type": "1",
+          "inventory_type_string": "Owned"
+        },
+        "bnpl_options": []
+      },
+      {
+        "condition_id": "0",
+        "discount": "3,300",
+        "drop_price": "56,500",
+        "has_tamara": true,
+        "id": "315872",
+        "image_url": "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/315872/orignal-1788875032-947_cut.jpg?v=1",
+        "images_urls": [
+          "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/315872/orignal-1788875032-947_cut.jpg?v=1",
+          "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/315872/orignal-1788875029-567_cut.jpg?v=1"
+        ],
+        "is_booked": false,
+        "monthly_installment": "1,147",
+        "product_url": "/en/cardetail/hyundai-kona-used-315872",
+        "sellingprice": "53,200",
+        "uniqueId": 315872,
+        "title": "Hyundai Kona SMART 2023 ",
+        "tags": [
+          {
+            "key": "used",
+            "text": "Used"
+          },
+          {
+            "key": "odometer",
+            "text": "51,336 KM"
+          }
+        ],
+        "campaign_id": null,
+        "campaign_txt": null,
+        "campaign_bg_color_hex": null,
+        "campaigns": [],
+        "campaign_tags": [],
+        "warranty_tag": {
+          "tag_name": "**Inspected & Guaranteed**",
+          "icon": "https://cdn.syarah.com/syarah/bundles/warranty-verified.png",
+          "text_color": "#3C56D4",
+          "background_color": "#EFF6FF",
+          "tag_key": "inspected"
+        },
+        "g4_data_layer": {
+          "post_id": "315872",
+          "post_price": 53200,
+          "post_make": "Hyundai",
+          "post_model": "Kona",
+          "post_year": 2023,
+          "post_ext": "SMART",
+          "post_origin": "Saudi",
+          "post_condition": "Used",
+          "post_city": "Riyadh",
+          "post_exterior_color_id": "White",
+          "post_interior_color_id": "Grey ",
+          "post_fuel": "Gasoline",
+          "post_transmission": "CVT",
+          "post_cabin": null,
+          "post_mileage": "51,336",
+          "post_drivetrain": "FWD",
+          "post_engine_size": "2.0",
+          "post_cylinder": null,
+          "is_finance": "yes",
+          "inventory_type": "1",
+          "inventory_type_string": "Owned"
+        },
+        "bnpl_options": [
+          "https://cdn.syarah.com/syarah/bundles/bnpl-amwal.png",
+          "https://cdn.syarah.com/syarah/bundles/bnpl-tamara.png"
+        ]
+      },
+      {
+        "color_variants": [
+          {
+            "color_code": "#FFFFFF",
+            "color_id": "1",
+            "post_id": "280732"
+          },
+          {
+            "color_code": "#BDBDBD",
+            "color_id": "10",
+            "post_id": "280736"
+          },
+          {
+            "color_code": "#686A6C",
+            "color_id": "18",
+            "post_id": "280738"
+          }
+        ],
+        "condition_id": "1",
+        "has_tamara": false,
+        "id": "293666",
+        "image_url": "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/293666/original-1773361399549-5719475_edit.jpg?v=1",
+        "images_urls": [
+          "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/293666/original-1773361399549-5719475_edit.jpg?v=1",
+          "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/293666/original-1773361439382-5719476_edit.jpg?v=1"
+        ],
+        "is_booked": false,
+        "monthly_installment": "1,606",
+        "product_url": "/en/cardetail/hyundai-kona-new-293666",
+        "sellingprice": "84,525",
+        "uniqueId": 293666,
+        "title": "Hyundai Kona Fleet 2026 ",
+        "tags": [
+          {
+            "key": "new",
+            "text": "New"
+          }
+        ],
+        "campaign_id": null,
+        "campaign_txt": null,
+        "campaign_bg_color_hex": null,
+        "campaigns": [],
+        "campaign_tags": [],
+        "warranty_tag": {
+          "tag_name": "**Dealership Warranty**",
+          "icon": "https://cdn.syarah.com/syarah/bundles/warranty-new.png",
+          "text_color": "#00B362",
+          "background_color": "#EAFFF6",
+          "tag_key": "agency_warranty",
+          "info": {
+            "icon": "https://cdn.syarah.com/syarah/bundles/search-warranty-tag-icon.png",
+            "text": "This car is covered by the authorized dealer’s warranty, providing coverage for the car’s parts and components in accordance with the dealer’s terms and conditions.",
+            "title": "**Authorized Dealership Warranty**"
+          }
+        },
+        "g4_data_layer": {
+          "post_id": "293666",
+          "post_price": 84525,
+          "post_make": "Hyundai",
+          "post_model": "Kona",
+          "post_year": 2026,
+          "post_ext": "Fleet",
+          "post_origin": "Saudi",
+          "post_condition": "New",
+          "post_city": "Al Qurayyat",
+          "post_exterior_color_id": "Black",
+          "post_interior_color_id": "Beige",
+          "post_fuel": "Gasoline",
+          "post_transmission": "CVT",
+          "post_cabin": null,
+          "post_mileage": null,
+          "post_drivetrain": "FWD",
+          "post_engine_size": "2.0",
+          "post_cylinder": null,
+          "is_finance": "yes",
+          "inventory_type": "3",
+          "inventory_type_string": "Dealer"
+        },
+        "bnpl_options": []
+      }
+    ],
+    "products_count": 38,
+    "total_pages": 2,
+    "page": 1,
+    "page_size": 20,
+    "selected": [
+      {
+        "id": "60",
+        "name": "Hyundai",
+        "name_ar": "هيونداي",
+        "name_en": "Hyundai",
+        "count": 38,
+        "logo": "https://cdn-frontend-r2.syarah.com/prod/cars/60.png",
+        "origin_name_en": "Hyundai",
+        "searchable_text": "هيونداي hyundai",
+        "icon_url": "https://cdn-frontend-r2.syarah.com/prod/cars/60.png",
+        "show": true,
+        "filterField": "make_id"
+      },
+      {
+        "id": "1901",
+        "name": "Kona",
+        "name_ar": "كونا",
+        "name_en": "Kona",
+        "count": 38,
+        "parent_ids": [
+          "60"
+        ],
+        "parent_data": [
+          {
+            "parent_filter": "make_id",
+            "id": "60",
+            "name": "هيونداي",
+            "logo": "https://cdn-frontend-r2.syarah.com/prod/cars/60.png"
+          }
+        ],
+        "searchable_text": "كونا kona",
+        "show": true,
+        "filterField": "model_id"
+      },
+      {
+        "facetName": "year",
+        "type": "range",
+        "filterField": "year",
+        "displayName": "Year",
+        "position": null,
+        "range_values": {
+          "gap": 1,
+          "start": 2023,
+          "end": 2026,
+          "unit": "",
+          "unit_ar": "",
+          "unit_en": "",
+          "from": "2023",
+          "to": "2027"
+        },
+        "show": true
+      }
+    ],
+    "title": "Cars Hyundai Kona from 2023 to 2027 for sale in Saudi Arabia - 38 cars",
+    "category_path": "autos>all",
+    "similar_items": []
+  }
+}

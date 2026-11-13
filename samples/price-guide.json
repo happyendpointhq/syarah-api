@@ -1,0 +1,98 @@
+{
+  "success": true,
+  "data": {
+    "make_id": "4",
+    "model_id": "695",
+    "year": null,
+    "entries": [
+      {
+        "id": 2026,
+        "make_id": 4,
+        "model_id": 695,
+        "path": "/toyota/camry/2026",
+        "ar": [
+          {
+            "title": "تويوتا كامري 2026 e",
+            "min_price": 109250,
+            "avg_price": 118340,
+            "max_price": 149500,
+            "link": "https://syarah.com/filters?make_id=4&model_id=695&trim_id=2791&year_from=2026&year_to=2026"
+          },
+          {
+            "title": "تويوتا كامري 2026 جراندي",
+            "min_price": 148350,
+            "avg_price": 157481,
+            "max_price": 171235,
+            "link": "https://syarah.com/filters?make_id=4&model_id=695&trim_id=229&year_from=2026&year_to=2026"
+          }
+        ],
+        "en": [
+          {
+            "title": "Toyota Camry 2026 E",
+            "min_price": 109250,
+            "avg_price": 118340,
+            "max_price": 149500,
+            "link": "https://syarah.com/filters?make_id=4&model_id=695&trim_id=2791&year_from=2026&year_to=2026"
+          },
+          {
+            "title": "Toyota Camry 2026 Grande",
+            "min_price": 148350,
+            "avg_price": 157481,
+            "max_price": 171235,
+            "link": "https://syarah.com/filters?make_id=4&model_id=695&trim_id=229&year_from=2026&year_to=2026"
+          }
+        ],
+        "summary": {
+          "min_price": 106950,
+          "avg_price": 122855,
+          "max_price": 178250,
+          "link": "https://syarah.com/autos/toyota/camry/2026"
+        }
+      },
+      {
+        "id": 2024,
+        "make_id": 4,
+        "model_id": 695,
+        "path": "/toyota/camry/2024",
+        "ar": [
+          {
+            "title": "تويوتا كامري 2024 le",
+            "min_price": 77050,
+            "avg_price": 112675,
+            "max_price": 143175,
+            "link": "https://syarah.com/filters?make_id=4&model_id=695&trim_id=627&year_from=2024&year_to=2024"
+          },
+          {
+            "title": "تويوتا كامري 2024 le std",
+            "min_price": 109940,
+            "avg_price": 119340,
+            "max_price": 141450,
+            "link": "https://syarah.com/filters?make_id=4&model_id=695&trim_id=227&year_from=2024&year_to=2024"
+          }
+        ],
+        "en": [
+          {
+            "title": "Toyota Camry 2024 LE",
+            "min_price": 77050,
+            "avg_price": 112675,
+            "max_price": 143175,
+            "link": "https://syarah.com/filters?make_id=4&model_id=695&trim_id=627&year_from=2024&year_to=2024"
+          },
+          {
+            "title": "Toyota Camry 2024 LE",
+            "min_price": 109940,
+            "avg_price": 119340,
+            "max_price": 141450,
+            "link": "https://syarah.com/filters?make_id=4&model_id=695&trim_id=227&year_from=2024&year_to=2024"
+          }
+        ],
+        "summary": {
+          "min_price": 77050,
+          "avg_price": 123752,
+          "max_price": 167900,
+          "link": "https://syarah.com/autos/toyota/camry/2024"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "car_id": "308049",
+    "cars": [
+      {
+        "condition_id": "1",
+        "has_tamara": true,
+        "id": "321168",
+        "image_url": "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/321168/orignal-1792575379-376_cut.jpg?v=1",
+        "images_urls": [
+          "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/321168/orignal-1792575379-376_cut.jpg?v=1"
+        ],
+        "is_booked": false,
+        "monthly_installment": "1,023",
+        "product_url": "/en/cardetail/chery-arrizo-6-pro-new-321168",
+        "sellingprice": "51,175",
+        "uniqueId": 321168,
+        "title": "Chery Arrizo 6 Pro Luxury 2025 ",
+        "tags": [
+          {
+            "key": "new",
+            "text": "New"
+          }
+        ],
+        "campaign_id": null,
+        "campaign_txt": null,
+        "campaign_bg_color_hex": null,
+        "campaigns": [],
+        "campaign_tags": [],
+        "warranty_tag": {
+          "tag_name": "**Dealership Warranty**",
+          "icon": "https://cdn.syarah.com/syarah/bundles/warranty-new.png",
+          "text_color": "#00B362",
+          "background_color": "#EAFFF6",
+          "tag_key": "agency_warranty",
+          "info": {
+            "icon": "https://cdn.syarah.com/syarah/bundles/search-warranty-tag-icon.png",
+            "text": "This car is covered by the authorized dealer’s warranty, providing coverage for the car’s parts and components in accordance with the dealer’s terms and conditions.",
+            "title": "**Authorized Dealership Warranty**"
+          }
+        },
+        "g4_data_layer": {
+          "post_id": "321168",
+          "post_price": 51175,
+          "post_make": "Chery",
+          "post_model": "Arrizo 6 Pro",
+          "post_year": 2025,
+          "post_ext": "Luxury",
+          "post_origin": "Saudi",
+          "post_condition": "New",
+          "post_city": "Riyadh",
+          "post_exterior_color_id": "Grey ",
+          "post_interior_color_id": "Black",
+          "post_fuel": "Gasoline",
+          "post_transmission": "CVT",
+          "post_cabin": null,
+          "post_mileage": null,
+          "post_drivetrain": "FWD",
+          "post_engine_size": "1.5",
+          "post_cylinder": null,
+          "is_finance": "yes",
+          "inventory_type": "1",
+          "inventory_type_string": "Owned"
+        },
+        "bnpl_options": [
+          "https://cdn.syarah.com/syarah/bundles/bnpl-amwal.png"
+        ]
+      },
+      {
+        "color_variants": [
+          {
+            "color_code": "#000000",
+            "color_id": "2",
+            "post_id": "188739"
+          }
+        ],
+        "condition_id": "1",
+        "discount": "6,989",
+        "drop_price": "58,739",
+        "has_tamara": false,
+        "id": "188739",
+        "image_url": "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/188739/orignal-1705481720-744_cut.jpeg?v=1",
+        "images_urls": [
+          "https://cdn.syarah.com/photos-thumbs/online-v1/0x300/online/posts/188739/orignal-1705481720-744_cut.jpeg?v=1"
+        ],
+        "is_booked": false,
+        "monthly_installment": "1,034",
+        "product_url": "/en/cardetail/mg-zs-new-188739",
+        "sellingprice": "51,750",
+        "uniqueId": 188739,
+        "title": "MG ZS LUX 2024 ",
+        "tags": [
+          {
+            "key": "new",
+            "text": "New"
+          }
+        ],
+        "campaign_id": null,
+        "campaign_txt": null,
+        "campaign_bg_color_hex": null,
+        "campaigns": [],
+        "campaign_tags": [],
+        "warranty_tag": {
+          "tag_name": "**Dealership Warranty**",
+          "icon": "https://cdn.syarah.com/syarah/bundles/warranty-new.png",
+          "text_color": "#00B362",
+          "background_color": "#EAFFF6",
+          "tag_key": "agency_warranty",
+          "info": {
+            "icon": "https://cdn.syarah.com/syarah/bundles/search-warranty-tag-icon.png",
+            "text": "This car is covered by the authorized dealer’s warranty, providing coverage for the car’s parts and components in accordance with the dealer’s terms and conditions.",
+            "title": "**Authorized Dealership Warranty**"
+          }
+        },
+        "g4_data_layer": {
+          "post_id": "188739",
+          "post_price": 51750,
+          "post_make": "MG",
+          "post_model": "ZS",
+          "post_year": 2024,
+          "post_ext": "LUX",
+          "post_origin": "Saudi",
+          "post_condition": "New",
+          "post_city": "Al Qurayyat",
+          "post_exterior_color_id": "Black",
+          "post_interior_color_id": "Light Grey",
+          "post_fuel": "Gasoline",
+          "post_transmission": "CVT",
+          "post_cabin": null,
+          "post_mileage": null,
+          "post_drivetrain": "FWD",
+          "post_engine_size": "1.5",
+          "post_cylinder": null,
+          "is_finance": "yes",
+          "inventory_type": "3",
+          "inventory_type_string": "Dealer"
+        },
+        "bnpl_options": []
+      }
+    ]
+  }
+}
